@@ -1,0 +1,8 @@
+2026-12-07T14:20:42Z INFO Logging to /tmp/logs/testing_2026-12-07T14-20-42Z.log.
+2026-12-07T14:20:42Z INFO Update qualifying-rave-visualizer-content-ids (base directory /tmp; testing mode).
+2026-12-07T14:20:44Z INFO Processing 2 items (0 already recorded).
+2026-12-07T14:20:44Z INFO [1/2] 267e6117-cb70-4d42-8f27-4d41478026e4: 0.1 s; peak memory 146 MiB.
+2026-12-07T14:20:44Z INFO [2/2] 13cba0db-3372-402e-b196-b7b7e5a336a2: 0.1 s; peak memory 146 MiB.
+2026-12-07T14:20:45Z INFO Wrote 2 records to /tmp/derivatives/testing_rave_table_compatibility.zarr (2 new, 0 failed) in 0.0 min (peak memory 179 MiB).
+2026-12-07T14:20:45Z INFO Batch summary: considered=2 new=2 failed=0 left=0 stopped=none
+2026-12-07T14:20:45Z INFO Progress: 2 of 9 candidates recorded (22.2%).

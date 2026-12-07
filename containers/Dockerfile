@@ -15,14 +15,11 @@
 # The image holds only the environment, not this cache's code. The code is mounted at run time, so
 # a single image serves any revision of it.
 #
-# TODO: pin a release (`:0.1.0`) rather than `:latest` if this cache should hold its orchestration
-# still, and use `:nwb` instead if it streams remote NWB files — that tag already carries h5py,
-# zarr, pynwb, hdmf-zarr, remfile, s3fs and the NWB Inspector.
 FROM ghcr.io/dandi-cache/dandi-cache-utils:latest
 
 # The source label associates the image on the GitHub Container Registry with this repository.
-LABEL org.opencontainers.image.source="https://github.com/dandi-cache/<cache-name>"
-LABEL org.opencontainers.image.description="The pinned runtime environment for the DANDI Cache <cache-name> update pipeline."
+LABEL org.opencontainers.image.source="https://github.com/ember-cache/qualifying-rave-visualizer-content-ids"
+LABEL org.opencontainers.image.description="The runtime environment for the EMBER RAVE-compatible table index."
 
 # This cache's own processing dependencies, installed whether or not it has any. A cache that
 # declares none resolves to an empty install, so keeping these lines costs one no-op layer, and

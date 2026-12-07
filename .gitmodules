@@ -1,3 +1,4 @@
 [submodule "workspace"]
 	path = workspace
-	url = ./workspace
+	url = ../qualifying-rave-visualizer-content-ids.git
+	datalad-url = https://github.com/ember-cache/qualifying-rave-visualizer-content-ids.git

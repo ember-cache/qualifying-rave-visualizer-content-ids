@@ -1,0 +1,15 @@
+2026-12-10T21:11:14Z INFO Logging to /tmp/logs/update_2026-12-10T21-11-14Z.log.
+2026-12-10T21:11:14Z INFO Update qualifying-rave-visualizer-content-ids (base directory /tmp).
+2026-12-10T21:11:16Z INFO Processing 9 items (0 already recorded).
+2026-12-10T21:11:16Z INFO [1/9] 54e5faf4-c8d1-48b9-975d-43d6b6ab56ed: 0.1 s; peak memory 146 MiB.
+2026-12-10T21:11:16Z INFO [2/9] 83ac6e02-9b18-4a45-8635-6c37b004fcd7: 0.1 s; peak memory 146 MiB.
+2026-12-10T21:11:16Z INFO [3/9] ed8966a5-6a1a-495a-a663-24c569c95a38: 0.1 s; peak memory 146 MiB.
+2026-12-10T21:11:16Z INFO [4/9] ff6faecf-7b36-4099-a2a4-7a72bf2cfe3e: 0.1 s; peak memory 146 MiB.
+2026-12-10T21:11:16Z INFO [5/9] b998f419-2b0d-41c5-bb3c-be29da07ac7d: 0.1 s; peak memory 146 MiB.
+2026-12-10T21:11:16Z INFO [6/9] 13cba0db-3372-402e-b196-b7b7e5a336a2: 0.2 s; peak memory 146 MiB.
+2026-12-10T21:11:16Z INFO [7/9] 267e6117-cb70-4d42-8f27-4d41478026e4: 0.2 s; peak memory 146 MiB.
+2026-12-10T21:11:17Z INFO [8/9] 3231eda0-bc98-41ad-a286-8996f09c1753: 0.2 s; peak memory 146 MiB.
+2026-12-10T21:11:17Z INFO [9/9] d3b0518f-6b62-4f26-aa67-cac14a271f69: 0.3 s; peak memory 146 MiB.
+2026-12-10T21:11:17Z INFO Wrote 9 records to /tmp/derivatives/rave_table_compatibility.zarr (9 new, 0 failed) in 0.0 min (peak memory 186 MiB).
+2026-12-10T21:11:17Z INFO Batch summary: considered=9 new=9 failed=0 left=0 stopped=none
+2026-12-10T21:11:17Z INFO Progress: 9 of 9 candidates recorded (100.0%).

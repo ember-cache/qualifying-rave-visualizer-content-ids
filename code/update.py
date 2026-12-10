@@ -28,16 +28,14 @@ def header_assessment(body: bytes, /) -> dict:
     if len(body) > MAX_TABLE_BYTES:
         return {**common, "compatible": False, "reason": "too_large", "columns": []}
 
-    try:
-        text = body.decode("utf-8-sig")
-    except UnicodeDecodeError:
-        return {**common, "compatible": False, "reason": "not_utf8", "columns": []}
+    text = body.decode("utf-8-sig", errors="replace")
 
     header_end = min((position for position in (text.find("\r"), text.find("\n")) if position >= 0), default=-1)
     first_line = text if header_end < 0 else text[:header_end]
     delimiter = "," if "\t" not in first_line and "," in first_line else "\t"
     try:
-        columns = next(csv.reader(io.StringIO(text, newline=""), delimiter=delimiter), [])
+        rows = csv.reader(io.StringIO(text, newline=""), delimiter=delimiter)
+        columns = next((row for row in rows if any(field.strip() for field in row)), [])
     except csv.Error:
         return {**common, "compatible": False, "reason": "invalid_header", "columns": []}
 
@@ -90,12 +88,15 @@ def public_dandisets() -> dict[str, str]:
 
 
 def current_tables(*, s3_client, names: dict[str, str]) -> dict[str, dict]:
-    """Read every public draft manifest, failing the update rather than publishing a partial index."""
+    """Read the public draft manifests that are anonymously accessible."""
 
     def read_one(dandiset_id: str, /) -> tuple[str, list[dict]]:
         assets = dandi_cache.s3.dandiset_assets(s3_client, dandiset_id, version="draft")
         if assets is None:
-            raise RuntimeError(f"The public draft asset manifest for EMBER Dandiset {dandiset_id} was unreadable.")
+            dandi_cache.logger.warning(
+                "Draft manifest for Dandiset %s is unreadable; skipping it this run.", dandiset_id
+            )
+            return dandiset_id, []
         tables = [table for asset in assets if (table := table_from_asset(asset)) is not None]
         unique = {(table["contentId"], table["path"]): table for table in tables}
         return dandiset_id, sorted(unique.values(), key=lambda table: table["path"])

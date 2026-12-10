@@ -9,7 +9,6 @@ Contract version 1 accepts a public draft asset when all of these conditions hol
 
 - Its path ends in `.csv` or `.tsv`, case-insensitively.
 - Its manifest declares a nonnegative size no greater than 20 MiB.
-- Its bytes decode as UTF-8, with an optional leading byte-order mark.
 - Its header uses the same tab-first, comma-fallback delimiter detection as the visualizer.
 - Its header has no duplicate column names.
 - Its header contains the exact column names `Electrode`, `MNI152_x`, `MNI152_y`, `MNI152_z`, and `Label`, in any order and with any additional columns allowed.

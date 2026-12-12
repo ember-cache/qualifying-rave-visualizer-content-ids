@@ -1,0 +1,30 @@
+{
+    "Name": "Public EMBER tables compatible with the RAVE MNI152 electrode viewer",
+    "BIDSVersion": "1.11.1",
+    "DatasetType": "study",
+    "License": "CC-BY-4.0",
+    "Authors": [
+        "Brain BBQS"
+    ],
+    "Keywords": [
+        "EMBER",
+        "RAVE",
+        "electrodes",
+        "MNI152"
+    ],
+    "ReferencesAndLinks": [
+        "https://github.com/ember-cache/qualifying-rave-visualizer-content-ids",
+        "https://github.com/brain-bbqs/ember-rave-visualizer"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "dandi-cache-utils",
+            "Version": "0.3.20",
+            "CodeURL": "https://github.com/dandi-cache/dandi-cache-utils",
+            "Container": {
+                "ContainerType": "docker",
+                "ContainerTag": "ghcr.io/ember-cache/qualifying-rave-visualizer-content-ids"
+            }
+        }
+    ]
+}

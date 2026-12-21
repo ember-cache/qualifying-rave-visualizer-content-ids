@@ -1,0 +1,10 @@
+2026-12-21T05:58:55Z INFO Logging to /tmp/logs/update_2026-12-21T05-58-55Z.log.
+2026-12-21T05:58:55Z INFO Update qualifying-rave-visualizer-content-ids (base directory /tmp).
+2026-12-21T05:58:57Z INFO Processing 4 items (79 already recorded).
+2026-12-21T05:58:57Z INFO [1/4] 3a46a354-372e-4f71-8c1d-63d803c5006d: 0.0 s; peak memory 181 MiB.
+2026-12-21T05:58:57Z INFO [2/4] 7b0e6a24-5703-46bf-9a41-bf885d966174: 0.0 s; peak memory 181 MiB.
+2026-12-21T05:58:57Z INFO [3/4] a0c0864f-4d31-480f-b75a-7429824c969b: 0.1 s; peak memory 181 MiB.
+2026-12-21T05:58:57Z INFO [4/4] f64bf006-60b9-452d-b163-f70ed6f22471: 0.1 s; peak memory 181 MiB.
+2026-12-21T05:58:57Z INFO Wrote 83 records to /tmp/derivatives/rave_table_compatibility.zarr (4 new, 0 failed) in 0.0 min (peak memory 182 MiB).
+2026-12-21T05:58:57Z INFO Batch summary: considered=4 new=4 failed=0 left=0 stopped=none
+2026-12-21T05:58:57Z INFO Progress: 83 of 83 candidates recorded (100.0%).

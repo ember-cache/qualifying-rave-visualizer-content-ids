@@ -1,0 +1,6 @@
+2026-12-26T13:36:29Z INFO Logging to /tmp/logs/update_2026-12-26T13-36-29Z.log.
+2026-12-26T13:36:29Z INFO Update qualifying-rave-visualizer-content-ids (base directory /tmp).
+2026-12-26T13:36:31Z INFO Processing 0 items (83 already recorded).
+2026-12-26T13:36:31Z INFO Wrote 83 records to /tmp/derivatives/rave_table_compatibility.zarr (0 new, 0 failed) in 0.0 min (peak memory 186 MiB).
+2026-12-26T13:36:31Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-12-26T13:36:31Z INFO Progress: 83 of 83 candidates recorded (100.0%).
